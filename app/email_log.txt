@@ -1,0 +1,108 @@
+=== LOG MAIL [2025-12-12 10:56:42] ===
+To Admins: truongthanhsang31415@gmail.com
+Subject: KHÁCH HÀNG LIÊN HỆ: CHILL
+Content:
+Bạn có một liên hệ mới từ khách hàng.
+
+THÔNG TIN CHI TIẾT:
+--------------------------------
+Họ và tên: chill
+Email: angtenchill@gmail.com
+Chủ đề: buy
+--------------------------------
+NỘI DUNG TIN NHẮN:
+tôi muốn mua đồng hồ skibidi
+--------------------------------
+
+=================================================
+
+=== LOG MAIL [2025-12-12 11:00:16] ===
+To Admins: truongthanhsang31415@gmail.com
+Subject: KHÁCH HÀNG LIÊN HỆ: CHILL
+Content:
+Bạn có một liên hệ mới từ khách hàng.
+
+THÔNG TIN CHI TIẾT:
+--------------------------------
+Họ và tên: chill
+Email: angtenchill@gmail.com
+Chủ đề: collab
+--------------------------------
+NỘI DUNG TIN NHẮN:
+ayô hợp tác nào bro
+--------------------------------
+
+=================================================
+
+=== RESET PASSWORD LOG [2025-12-12 14:25:20] ===
+To: angtenchill@gmail.com
+New Password: vdsfy3
+=================================================
+
+=== LOG MAIL [2025-12-12 10:38:55] ===
+To Admins: Không tìm thấy Admin hoặc lỗi truy vấn SQL
+Subject: KHÁCH HÀNG LIÊN HỆ: HELIOS
+Content:
+Bạn có một liên hệ mới từ khách hàng.
+
+THÔNG TIN CHI TIẾT:
+--------------------------------
+Họ và tên: Helios
+Email: freak8927@gmail.com
+Chủ đề: warranty
+--------------------------------
+NỘI DUNG TIN NHẮN:
+Shop làm ăn rất ngon.
+--------------------------------
+
+=================================================
+
+=== RESET PASSWORD LOG [2025-12-12 10:44:03] ===
+To: Duy129@gmail.com
+New Password: ag26fu
+=================================================
+
+[2025-12-14 12:15:07] To: truongthanhsang31415@gmail.com | Sub: KHÁCH HÀNG LIÊN HỆ: CHILL
+=== LOG MAIL [2025-12-14 16:16:50] ===
+To Admins: truongthanhsang31415@gmail.com
+Subject: KHÁCH HÀNG LIÊN HỆ: CHILL
+Content:
+Bạn có một liên hệ mới từ khách hàng.
+
+THÔNG TIN CHI TIẾT:
+--------------------------------
+Họ và tên: chill
+Email: angtenchill@gmail.com
+Chủ đề: buy
+--------------------------------
+NỘI DUNG TIN NHẮN:
+cak
+--------------------------------
+
+=================================================
+
+=== RESET PASSWORD LOG [2025-12-14 16:17:07] ===
+To: truongthanhsang31415@gmail.com
+New Password: nfkmv6
+=================================================
+
+=== RESET PASSWORD LOG [2025-12-15 05:25:14] ===
+To: dominhdang3010@gmail.com
+New Password: ji658r
+=================================================
+
+=== RESET PASSWORD LOG [2025-12-15 05:25:55] ===
+To: dominhdang3010@gmail.com
+New Password: ngmd48
+=================================================
+
+=== RESET PASSWORD LOG [2026-03-10 04:14:38] ===
+To: necon12398@gmail.com
+New Password: afpger
+=================================================
+
+=== RESET PASSWORD LOG [2026-03-10 04:14:38] ===
+To: necon12398@gmail.com
+New Password: 80th1m
+=================================================
+

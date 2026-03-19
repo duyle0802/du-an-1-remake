@@ -1,0 +1,73 @@
+# Dự Án 1 - E-commerce Web Application
+
+Đây là dự án website thương mại điện tử được xây dựng dựa trên mô hình **MVC (Model-View-Controller)** sử dụng ngôn ngữ **PHP thuần (Native PHP)**. Dự án bao gồm đầy đủ các chức năng dành cho người dùng mua sắm và hệ thống quản trị nội dung dành riêng cho Admin.
+
+## 🚀 Tính Năng Theo Module
+
+### Giao diện Dành Cho Khách Hàng (Client)
+- **Duyệt sản phẩm**: Xem trang chủ, danh sách sản phẩm, báo cáo, bài viết.
+- **Chi tiết sản phẩm**: Cung cấp thông tin đầy đủ về giá cả, hình ảnh, bài mô tả chi tiết.
+- **Giỏ hàng & Mua hàng**: Thêm/xóa sản phẩm khỏi giỏ hàng nhanh chóng (Cart), hỗ trợ quy trình đặt mua hàng (Checkout).
+- **Thành viên**: Đăng nhập, Tạo tài khoản, Quản lý tài khoản cá nhân.
+- **Tính năng mở rộng**: Yêu thích sản phẩm (Wishlist).
+
+### Giao diện Quản trị Viên (Admin Panel)
+- **Bảo mật**: Yêu cầu tài khoản có quyền `admin` (`role = 'admin'`) để tiến hành truy cập `/admin`.
+- **Quản lý dữ liệu lớn**: Quản lý danh sách Sản phẩm, Danh mục Sản phẩm, Thành viên, Đơn hàng.
+- **Thống kê**: Cung cấp dashboard để quan sát số lượng, doanh thu dự án.
+
+### Kỹ Thuật Bề Dưới
+- Tổ chức code rõ ràng theo chuẩn kiến trúc **MVC**.
+- Hệ thống định tuyến một cửa (Single Entry Point Routing) qua `app/index.php`.
+- Tách biệt Layout Component bằng file: `header.php`, `footer.php`.
+- Hỗ trợ thao tác cập nhật dữ liệu mượt mà qua AJAX, có check request AJAX để tránh load lại header/footer khi không cần thiết.
+
+## 📁 Cấu Trúc Thư Mục
+
+Dự án được chia thành 2 phần tĩnh và động riêng biệt:
+
+```text
+du an 1/
+│
+├── app/                  # Chứa toàn bộ logic hoạt động của ứng dụng (Back-end)
+│   ├── Controllers/      # Tầng Controller xử lý điều hướng & logic (VD: PageController)
+│   ├── Models/           # Tầng Model khởi tạo kết nối database và truy vấn lấy dữ liệu
+│   ├── Views/            # Tầng View chứa các file giao diện PHP thực tế
+│   ├── database/         # Thư mục chứa file SQL để import cơ sở dữ liệu
+│   ├── uploads/          # Thư mục lưu trữ hình ảnh tải lên từ form
+│   └── index.php         # Bộ định tuyến cốt lõi (Router) của toàn bộ dự án
+│
+├── public/               # Thư mục chứa giao diện HTML thô ban đầu và các file tĩnh (Front-end)
+│   ├── css/              # Các file CSS định dạng giao diện
+│   ├── js/               # Các file Javascript xử lý hiệu ứng/sự kiện
+│   ├── image/            # Ảnh tĩnh hiển thị trên trang
+│   ├── admin/            # Source HTML UI tĩnh của trang quản trị
+│   └── *.html            # Các page tĩnh ban đầu dùng mockup (index, cart, detail...)
+│
+└── README.md             # Tài liệu dự án (bạn đang đọc)
+```
+
+## ⚙️ Yêu Cầu Môi Trường Cài Đặt
+- **Ngôn ngữ**: PHP >= 7.4 (Khuyến nghị PHP 8.x)
+- **Cơ sở dữ liệu**: MySQL hoặc MariaDB
+- **Web Server**: Apache hoặc Nginx (Sử dụng Laragon, XAMPP, hoặc MAMP)
+
+## 🛠️ Hướng Dẫn Cài Đặt và Biến Dự Án Thành Khả Dụng
+
+1. **Clone/Copy Project**:
+   Đưa thu mục codebase này thả vào document root (thư mục quản lý web) của server lưu trữ cục bộ:
+   - Với **Laragon**: copy vào `C:\laragon\www\` (ví dụ: `C:\laragon\www\web108\du an 1`)
+   - Với **XAMPP**: copy vào `C:\xampp\htdocs\`
+
+2. **Cập Nhật CSDL (Database)**:
+   - Truy cập trang quản trị dữ liệu như phpMyAdmin (thường là `http://localhost/phpmyadmin`) hoặc phần mềm như HeidiSQL.
+   - Tạo mới một database.
+   - Import file dữ liệu đuôi `.sql` nằm trong thư mục `app/database/` vào database vừa khởi tạo.
+
+3. **Cấu Hình Kết Nối File**:
+   - Tìm kiếm file chịu trách nhiệm kết nối Database (thường nằm ở `app/Models/` hoặc các file config trực tiếp).
+   - Đổi giá trị Host, Username (vd: `root`), Password (vd: ``) cùng Tên Database cho tương thích với máy của bạn.
+
+4. **Trải Nghiệm Dự Án**:
+   - **Giao diện mua sắm website gốc**: `http://localhost/web108/du an 1/app/` (Lưu ý đường dẫn có thể thay đổi tùy thuộc vào tên domain ảo trên Laragon, ví dụ `http://du-an-1.test/app/`).
+   - **Giao diện trang nhập quyền Admin**: Bổ sung hậu tố `/admin` vào sau URL gốc, ví dụ: `http://localhost/web108/du an 1/app/admin`. *Bạn cần đăng nhập bằng một tài khoản có gán role 'admin' trước.*
